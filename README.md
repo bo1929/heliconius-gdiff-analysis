@@ -1,6 +1,6 @@
 # *Heliconius* analysis using gdiff
 ```
-ani-analysis/          LEVEL 1 — ANI comparison + dip test
+ani-analysis/          
   build.py                 builds tables/ + merged-distances.tsv from outputs/
   plot-butterfly-ani.R     reads samples/ + dist/
   outputs/                 per-tool outputs: ANIm raw, mash, skani, dashing2, fastani
